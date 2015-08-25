@@ -1,7 +1,5 @@
 # API Documentation
 
-d slghsdog hsoghoishgf
-
 ## Comparator
 
 
